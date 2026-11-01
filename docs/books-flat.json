@@ -1,5 +1,16 @@
 [
   {
+    "title": "AIエージェントの導き方：未知を探し、仮説を育て、安全に動かすために",
+    "author": "山﨑 忠史",
+    "image": "https://m.media-amazon.com/images/I/41fZ-q54KGL._SL160_.jpg",
+    "releaseDate": "2026-10-27",
+    "amazonUrl": "https://www.amazon.co.jp/dp/450259251X?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "llm"
+    ]
+  },
+  {
     "title": "AWSの知識地図［改訂新版］",
     "author": "菊池 修治, 深澤 俊, 洲崎 義人, 伊豫谷 優希",
     "image": "https://m.media-amazon.com/images/I/51VQ9P-2pAL._SL160_.jpg",
@@ -30,39 +41,6 @@
       "automation",
       "genai",
       "llm"
-    ]
-  },
-  {
-    "title": "作って学ぶ生成AIモバイルアプリ──Firebase AI LogicとGenkitでFlutterアプリにGeminiを実装",
-    "author": "鶴岡 秀樹, 河面 知定",
-    "image": "https://m.media-amazon.com/images/I/51hE-9HpgNL._SL160_.jpg",
-    "releaseDate": "2026-09-30",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HJQNVCN9?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "flutter",
-      "genai"
-    ]
-  },
-  {
-    "title": "AIエージェント導入を任されたら読む本",
-    "author": "志賀 琢也, 川西 里佳, 上山 俊佑",
-    "image": "https://m.media-amazon.com/images/I/41l9nVPg9UL._SL160_.jpg",
-    "releaseDate": "2026-09-25",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HKZ1DGYL?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "llm"
-    ]
-  },
-  {
-    "title": "Interface 2026年11月号",
-    "author": "Interface編集部",
-    "image": "https://m.media-amazon.com/images/I/516TcZsv54L._SL160_.jpg",
-    "releaseDate": "2026-09-25",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HG9CTRMF?tag=yzak-nra-22",
-    "tags": [
-      "general"
     ]
   }
 ]

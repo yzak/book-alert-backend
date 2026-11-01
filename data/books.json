@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-25T04:10:29.066Z",
+  "updatedAt": "2026-11-01T05:31:18.154Z",
   "availableTags": [
     {
       "id": "aws",
@@ -69,6 +69,28 @@
   ],
   "books": [
     {
+      "id": "450259251X",
+      "asin": "450259251X",
+      "title": "AIエージェントの導き方：未知を探し、仮説を育て、安全に動かすために",
+      "author": "山﨑 忠史",
+      "authors": [
+        "山﨑 忠史"
+      ],
+      "publisher": "中央経済社",
+      "releaseDate": "2026-10-27",
+      "publishedAt": "2026-10-27",
+      "image": "https://m.media-amazon.com/images/I/41fZ-q54KGL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/41fZ-q54KGL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/450259251X?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/450259251X?tag=yzak-nra-22",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "price": 3630,
+      "currency": "JPY"
+    },
+    {
       "id": "4297160153",
       "asin": "4297160153",
       "title": "AWSの知識地図［改訂新版］",
@@ -112,7 +134,7 @@
         "ai",
         "llm"
       ],
-      "price": 2200,
+      "price": 2156,
       "currency": "JPY"
     },
     {
@@ -136,75 +158,6 @@
         "llm"
       ],
       "price": 2420,
-      "currency": "JPY"
-    },
-    {
-      "id": "B0HJQNVCN9",
-      "asin": "B0HJQNVCN9",
-      "title": "作って学ぶ生成AIモバイルアプリ──Firebase AI LogicとGenkitでFlutterアプリにGeminiを実装",
-      "author": "鶴岡 秀樹, 河面 知定",
-      "authors": [
-        "鶴岡 秀樹",
-        "河面 知定"
-      ],
-      "publisher": "技術評論社",
-      "releaseDate": "2026-09-30",
-      "publishedAt": "2026-09-30",
-      "image": "https://m.media-amazon.com/images/I/51hE-9HpgNL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/51hE-9HpgNL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HJQNVCN9?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HJQNVCN9?tag=yzak-nra-22",
-      "tags": [
-        "ai",
-        "flutter",
-        "genai"
-      ],
-      "price": 3881,
-      "currency": "JPY"
-    },
-    {
-      "id": "B0HKZ1DGYL",
-      "asin": "B0HKZ1DGYL",
-      "title": "AIエージェント導入を任されたら読む本",
-      "author": "志賀 琢也, 川西 里佳, 上山 俊佑",
-      "authors": [
-        "志賀 琢也",
-        "川西 里佳",
-        "上山 俊佑"
-      ],
-      "publisher": "日経BP",
-      "releaseDate": "2026-09-25",
-      "publishedAt": "2026-09-25",
-      "image": "https://m.media-amazon.com/images/I/41l9nVPg9UL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/41l9nVPg9UL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HKZ1DGYL?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HKZ1DGYL?tag=yzak-nra-22",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "price": 3234,
-      "currency": "JPY"
-    },
-    {
-      "id": "B0HG9CTRMF",
-      "asin": "B0HG9CTRMF",
-      "title": "Interface 2026年11月号",
-      "author": "Interface編集部",
-      "authors": [
-        "Interface編集部"
-      ],
-      "publisher": "CQ出版",
-      "releaseDate": "2026-09-25",
-      "publishedAt": "2026-09-25",
-      "image": "https://m.media-amazon.com/images/I/516TcZsv54L._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/516TcZsv54L._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HG9CTRMF?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HG9CTRMF?tag=yzak-nra-22",
-      "tags": [
-        "general"
-      ],
-      "price": 1430,
       "currency": "JPY"
     }
   ]
