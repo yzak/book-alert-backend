@@ -1,12 +1,45 @@
 [
   {
-    "title": "AIエージェントの導き方：未知を探し、仮説を育て、安全に動かすために",
-    "author": "山﨑 忠史",
-    "image": "https://m.media-amazon.com/images/I/41fZ-q54KGL._SL160_.jpg",
-    "releaseDate": "2026-10-27",
-    "amazonUrl": "https://www.amazon.co.jp/dp/450259251X?tag=yzak-nra-22",
+    "title": "AWSマルチアカウント実務入門　統合の進め方と運用方法［AWS深掘りガイド］",
+    "author": "山﨑 翔平",
+    "image": "https://m.media-amazon.com/images/I/517VQuSQDpL._SL160_.jpg",
+    "releaseDate": "2026-11-06",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HGKKW4WN?tag=yzak-nra-22",
+    "tags": [
+      "aws"
+    ]
+  },
+  {
+    "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
+    "author": "中村 俊也",
+    "image": "https://m.media-amazon.com/images/I/517yFJE2StL._SL160_.jpg",
+    "releaseDate": "2026-11-06",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4296221205?tag=yzak-nra-22",
     "tags": [
       "ai",
+      "genai",
+      "llm"
+    ]
+  },
+  {
+    "title": "徹底攻略 AWS認定 ソリューションアーキテクト − プロフェッショナル教科書",
+    "author": "佐々木 拓郎, 小西 秀和, 越川 徹也, 西内 渓太, 西本 悠馬, 大林 優斗",
+    "image": "https://m.media-amazon.com/images/I/510N14VB5dL._SL160_.jpg",
+    "releaseDate": "2026-11-05",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4295025984?tag=yzak-nra-22",
+    "tags": [
+      "aws"
+    ]
+  },
+  {
+    "title": "小さな会社のAI業務改善の教科書: ChatGPTの次の一歩、Claude Codeに事務作業を渡す",
+    "author": "入山 航",
+    "image": "https://m.media-amazon.com/images/I/51H2V6DBSqL._SL160_.jpg",
+    "releaseDate": "2026-11-05",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HQG9SXCT?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai",
       "llm"
     ]
   },
