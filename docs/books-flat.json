@@ -1,5 +1,27 @@
 [
   {
+    "title": "FDE AI時代の新・高報酬エンジニア",
+    "author": "山下 大介",
+    "image": "https://m.media-amazon.com/images/I/41I5PtFAodL._SL160_.jpg",
+    "releaseDate": "2026-11-13",
+    "amazonUrl": "https://www.amazon.co.jp/dp/429622090X?tag=yzak-nra-22",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "title": "生成AIで学ぶPythonプログラミング入門",
+    "author": "吉田 雅裕",
+    "image": "https://m.media-amazon.com/images/I/41aR6p0JPxL._SL160_.jpg",
+    "releaseDate": "2026-11-11",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4297160056?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai",
+      "python"
+    ]
+  },
+  {
     "title": "AWSマルチアカウント実務入門　統合の進め方と運用方法［AWS深掘りガイド］",
     "author": "山﨑 翔平",
     "image": "https://m.media-amazon.com/images/I/517VQuSQDpL._SL160_.jpg",
@@ -22,6 +44,18 @@
     ]
   },
   {
+    "title": "ゼロからわかる Claude Code業務エージェントの教科書～チャットAIの次は仕事を任せるAI",
+    "author": "にゃんた",
+    "image": "https://m.media-amazon.com/images/I/51rL1YB14ZL._SL160_.jpg",
+    "releaseDate": "2026-11-06",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HNS12DFC?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai",
+      "llm"
+    ]
+  },
+  {
     "title": "徹底攻略 AWS認定 ソリューションアーキテクト − プロフェッショナル教科書",
     "author": "佐々木 拓郎, 小西 秀和, 越川 徹也, 西内 渓太, 西本 悠馬, 大林 優斗",
     "image": "https://m.media-amazon.com/images/I/510N14VB5dL._SL160_.jpg",
@@ -32,11 +66,23 @@
     ]
   },
   {
-    "title": "小さな会社のAI業務改善の教科書: ChatGPTの次の一歩、Claude Codeに事務作業を渡す",
-    "author": "入山 航",
-    "image": "https://m.media-amazon.com/images/I/51H2V6DBSqL._SL160_.jpg",
-    "releaseDate": "2026-11-05",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HQG9SXCT?tag=yzak-nra-22",
+    "title": "Amazon Bedrock実践ガイド 〜RAGとAIエージェントで進める業務効率化",
+    "author": "神野 雄大",
+    "image": "https://m.media-amazon.com/images/I/41vD9rNyYdL._SL160_.jpg",
+    "releaseDate": "2026-11-04",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4297160110?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "aws",
+      "llm"
+    ]
+  },
+  {
+    "title": "Claude AI活用 最強の教科書",
+    "author": "西 俊明",
+    "image": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
+    "releaseDate": "2026-10-27",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4297159554?tag=yzak-nra-22",
     "tags": [
       "ai",
       "genai",
@@ -61,18 +107,6 @@
     "amazonUrl": "https://www.amazon.co.jp/dp/B0HHQXJ7HF?tag=yzak-nra-22",
     "tags": [
       "ai",
-      "llm"
-    ]
-  },
-  {
-    "title": "Claude Coworkではじめるシゴト自動化入門",
-    "author": "神田良輝",
-    "image": "https://m.media-amazon.com/images/I/51g5ozQMn9L._SL160_.jpg",
-    "releaseDate": "2026-10-15",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4295025852?tag=yzak-nra-22",
-    "tags": [
-      "automation",
-      "genai",
       "llm"
     ]
   }
