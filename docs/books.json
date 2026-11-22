@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-15T05:52:50.723Z",
+  "updatedAt": "2026-11-22T06:06:44.320Z",
   "availableTags": [
     {
       "id": "aws",
@@ -69,24 +69,55 @@
   ],
   "books": [
     {
-      "id": "429622090X",
-      "asin": "429622090X",
-      "title": "FDE AI時代の新・高報酬エンジニア",
-      "author": "山下 大介",
+      "id": "4865944877",
+      "asin": "4865944877",
+      "title": "エンタープライズ品質の設計を実現する　AIエージェント開発入門",
+      "author": "堀井 大砂, 森 章, 瀬戸 敏博, 福地 孝哉, 日髙 千紘, 猿橋 大介",
       "authors": [
-        "山下 大介"
+        "堀井 大砂",
+        "森 章",
+        "瀬戸 敏博",
+        "福地 孝哉",
+        "日髙 千紘",
+        "猿橋 大介"
       ],
-      "publisher": "日経BP",
-      "releaseDate": "2026-11-13",
-      "publishedAt": "2026-11-13",
-      "image": "https://m.media-amazon.com/images/I/41I5PtFAodL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/41I5PtFAodL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/429622090X?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/429622090X?tag=yzak-nra-22",
+      "publisher": "リックテレコム",
+      "releaseDate": "2026-11-18",
+      "publishedAt": "2026-11-18",
+      "image": "https://m.media-amazon.com/images/I/41fDEKhflIL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/41fDEKhflIL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/4865944877?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/4865944877?tag=yzak-nra-22",
       "tags": [
-        "ai"
+        "ai",
+        "architecture",
+        "llm"
       ],
-      "price": 2420,
+      "price": 3740,
+      "currency": "JPY"
+    },
+    {
+      "id": "4295026115",
+      "asin": "4295026115",
+      "title": "できるChatGPT Work&Codex 仕事を自走させるAIエージェント実践術 (できるシリーズ)",
+      "author": "清水理史, できるシリーズ編集部",
+      "authors": [
+        "清水理史",
+        "できるシリーズ編集部"
+      ],
+      "publisher": "インプレス",
+      "releaseDate": "2026-11-17",
+      "publishedAt": "2026-11-17",
+      "image": "https://m.media-amazon.com/images/I/51-2LqbfZiL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51-2LqbfZiL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/4295026115?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/4295026115?tag=yzak-nra-22",
+      "tags": [
+        "ai",
+        "genai",
+        "llm"
+      ],
+      "price": 2200,
       "currency": "JPY"
     },
     {
@@ -113,6 +144,28 @@
       "currency": "JPY"
     },
     {
+      "id": "B0HNRJ8B3Y",
+      "asin": "B0HNRJ8B3Y",
+      "title": "LLMと進める仕様駆動開発",
+      "author": "かるでね, 森一晟",
+      "authors": [
+        "かるでね",
+        "森一晟"
+      ],
+      "publisher": "シーアンドアール研究所",
+      "releaseDate": "2026-11-09",
+      "publishedAt": "2026-11-09",
+      "image": "https://m.media-amazon.com/images/I/519vPa+ELDL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/519vPa+ELDL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRJ8B3Y?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HNRJ8B3Y?tag=yzak-nra-22",
+      "tags": [
+        "llm"
+      ],
+      "price": 3792,
+      "currency": "JPY"
+    },
+    {
       "id": "B0HGKKW4WN",
       "asin": "B0HGKKW4WN",
       "title": "AWSマルチアカウント実務入門　統合の進め方と運用方法［AWS深掘りガイド］",
@@ -131,29 +184,6 @@
         "aws"
       ],
       "price": 3450,
-      "currency": "JPY"
-    },
-    {
-      "id": "4296221205",
-      "asin": "4296221205",
-      "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
-      "author": "中村 俊也",
-      "authors": [
-        "中村 俊也"
-      ],
-      "publisher": "日経BP",
-      "releaseDate": "2026-11-06",
-      "publishedAt": "2026-11-06",
-      "image": "https://m.media-amazon.com/images/I/517yFJE2StL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/517yFJE2StL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4296221205?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4296221205?tag=yzak-nra-22",
-      "tags": [
-        "ai",
-        "genai",
-        "llm"
-      ],
-      "price": 2640,
       "currency": "JPY"
     },
     {
@@ -177,6 +207,27 @@
         "llm"
       ],
       "price": 2372,
+      "currency": "JPY"
+    },
+    {
+      "id": "B0HQP3CX1P",
+      "asin": "B0HQP3CX1P",
+      "title": "はじめての SQLite で学ぶ SQL 入門: 初心者が Excel・CSV のデータを集計できるようになるデータベースの基本",
+      "author": "牧野 誠",
+      "authors": [
+        "牧野 誠"
+      ],
+      "publisher": "",
+      "releaseDate": "2026-11-06",
+      "publishedAt": "2026-11-06",
+      "image": "https://m.media-amazon.com/images/I/51Jc4iAS7NL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Jc4iAS7NL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HQP3CX1P?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HQP3CX1P?tag=yzak-nra-22",
+      "tags": [
+        "database"
+      ],
+      "price": 980,
       "currency": "JPY"
     },
     {
@@ -206,6 +257,29 @@
       "currency": "JPY"
     },
     {
+      "id": "B0HQ2QC9TS",
+      "asin": "B0HQ2QC9TS",
+      "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
+      "author": "中村 俊也",
+      "authors": [
+        "中村 俊也"
+      ],
+      "publisher": "日経BP",
+      "releaseDate": "2026-11-05",
+      "publishedAt": "2026-11-05",
+      "image": "https://m.media-amazon.com/images/I/51DywbHK0hL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51DywbHK0hL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HQ2QC9TS?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HQ2QC9TS?tag=yzak-nra-22",
+      "tags": [
+        "ai",
+        "genai",
+        "llm"
+      ],
+      "price": 2587,
+      "currency": "JPY"
+    },
+    {
       "id": "4297160110",
       "asin": "4297160110",
       "title": "Amazon Bedrock実践ガイド 〜RAGとAIエージェントで進める業務効率化",
@@ -229,8 +303,31 @@
       "currency": "JPY"
     },
     {
-      "id": "4297159554",
-      "asin": "4297159554",
+      "id": "B0HB31KFPR",
+      "asin": "B0HB31KFPR",
+      "title": "Pythonではじめるデータ分析　良質メニュー100【AI対応版】 (金魚でもわかるシリーズ)",
+      "author": "梅津 雄一, 中野 貴広",
+      "authors": [
+        "梅津 雄一",
+        "中野 貴広"
+      ],
+      "publisher": "SBクリエイティブ",
+      "releaseDate": "2026-10-31",
+      "publishedAt": "2026-10-31",
+      "image": "https://m.media-amazon.com/images/I/51nNifsxjoL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51nNifsxjoL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HB31KFPR?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HB31KFPR?tag=yzak-nra-22",
+      "tags": [
+        "ai",
+        "python"
+      ],
+      "price": 3450,
+      "currency": "JPY"
+    },
+    {
+      "id": "B0HMC1KG3H",
+      "asin": "B0HMC1KG3H",
       "title": "Claude AI活用 最強の教科書",
       "author": "西 俊明",
       "authors": [
@@ -241,58 +338,11 @@
       "publishedAt": "2026-10-27",
       "image": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
       "imageUrl": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4297159554?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4297159554?tag=yzak-nra-22",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HMC1KG3H?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HMC1KG3H?tag=yzak-nra-22",
       "tags": [
         "ai",
         "genai",
-        "llm"
-      ],
-      "price": 2200,
-      "currency": "JPY"
-    },
-    {
-      "id": "4297160153",
-      "asin": "4297160153",
-      "title": "AWSの知識地図［改訂新版］",
-      "author": "菊池 修治, 深澤 俊, 洲崎 義人, 伊豫谷 優希",
-      "authors": [
-        "菊池 修治",
-        "深澤 俊",
-        "洲崎 義人",
-        "伊豫谷 優希"
-      ],
-      "publisher": "技術評論社",
-      "releaseDate": "2026-10-23",
-      "publishedAt": "2026-10-23",
-      "image": "https://m.media-amazon.com/images/I/51VQ9P-2pAL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/51VQ9P-2pAL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4297160153?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4297160153?tag=yzak-nra-22",
-      "tags": [
-        "aws"
-      ],
-      "price": 3080,
-      "currency": "JPY"
-    },
-    {
-      "id": "B0HHQXJ7HF",
-      "asin": "B0HHQXJ7HF",
-      "title": "ひとりビジネスのためのAIエージェント活用術　爆速でタスクを片付ける！「最強チーム」のつくり方",
-      "author": "池田 朋弘, スギノ ハルカ",
-      "authors": [
-        "池田 朋弘",
-        "スギノ ハルカ"
-      ],
-      "publisher": "インプレス",
-      "releaseDate": "2026-10-16",
-      "publishedAt": "2026-10-16",
-      "image": "https://m.media-amazon.com/images/I/51gSJItt3cL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/51gSJItt3cL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HHQXJ7HF?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HHQXJ7HF?tag=yzak-nra-22",
-      "tags": [
-        "ai",
         "llm"
       ],
       "price": 2156,

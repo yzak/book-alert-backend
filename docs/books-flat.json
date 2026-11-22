@@ -1,12 +1,26 @@
 [
   {
-    "title": "FDE AI時代の新・高報酬エンジニア",
-    "author": "山下 大介",
-    "image": "https://m.media-amazon.com/images/I/41I5PtFAodL._SL160_.jpg",
-    "releaseDate": "2026-11-13",
-    "amazonUrl": "https://www.amazon.co.jp/dp/429622090X?tag=yzak-nra-22",
+    "title": "エンタープライズ品質の設計を実現する　AIエージェント開発入門",
+    "author": "堀井 大砂, 森 章, 瀬戸 敏博, 福地 孝哉, 日髙 千紘, 猿橋 大介",
+    "image": "https://m.media-amazon.com/images/I/41fDEKhflIL._SL160_.jpg",
+    "releaseDate": "2026-11-18",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4865944877?tag=yzak-nra-22",
     "tags": [
-      "ai"
+      "ai",
+      "architecture",
+      "llm"
+    ]
+  },
+  {
+    "title": "できるChatGPT Work&Codex 仕事を自走させるAIエージェント実践術 (できるシリーズ)",
+    "author": "清水理史, できるシリーズ編集部",
+    "image": "https://m.media-amazon.com/images/I/51-2LqbfZiL._SL160_.jpg",
+    "releaseDate": "2026-11-17",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4295026115?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai",
+      "llm"
     ]
   },
   {
@@ -22,6 +36,16 @@
     ]
   },
   {
+    "title": "LLMと進める仕様駆動開発",
+    "author": "かるでね, 森一晟",
+    "image": "https://m.media-amazon.com/images/I/519vPa+ELDL._SL160_.jpg",
+    "releaseDate": "2026-11-09",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRJ8B3Y?tag=yzak-nra-22",
+    "tags": [
+      "llm"
+    ]
+  },
+  {
     "title": "AWSマルチアカウント実務入門　統合の進め方と運用方法［AWS深掘りガイド］",
     "author": "山﨑 翔平",
     "image": "https://m.media-amazon.com/images/I/517VQuSQDpL._SL160_.jpg",
@@ -29,18 +53,6 @@
     "amazonUrl": "https://www.amazon.co.jp/dp/B0HGKKW4WN?tag=yzak-nra-22",
     "tags": [
       "aws"
-    ]
-  },
-  {
-    "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
-    "author": "中村 俊也",
-    "image": "https://m.media-amazon.com/images/I/517yFJE2StL._SL160_.jpg",
-    "releaseDate": "2026-11-06",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4296221205?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "genai",
-      "llm"
     ]
   },
   {
@@ -56,6 +68,16 @@
     ]
   },
   {
+    "title": "はじめての SQLite で学ぶ SQL 入門: 初心者が Excel・CSV のデータを集計できるようになるデータベースの基本",
+    "author": "牧野 誠",
+    "image": "https://m.media-amazon.com/images/I/51Jc4iAS7NL._SL160_.jpg",
+    "releaseDate": "2026-11-06",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HQP3CX1P?tag=yzak-nra-22",
+    "tags": [
+      "database"
+    ]
+  },
+  {
     "title": "徹底攻略 AWS認定 ソリューションアーキテクト − プロフェッショナル教科書",
     "author": "佐々木 拓郎, 小西 秀和, 越川 徹也, 西内 渓太, 西本 悠馬, 大林 優斗",
     "image": "https://m.media-amazon.com/images/I/510N14VB5dL._SL160_.jpg",
@@ -63,6 +85,18 @@
     "amazonUrl": "https://www.amazon.co.jp/dp/4295025984?tag=yzak-nra-22",
     "tags": [
       "aws"
+    ]
+  },
+  {
+    "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
+    "author": "中村 俊也",
+    "image": "https://m.media-amazon.com/images/I/51DywbHK0hL._SL160_.jpg",
+    "releaseDate": "2026-11-05",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HQ2QC9TS?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai",
+      "llm"
     ]
   },
   {
@@ -78,35 +112,25 @@
     ]
   },
   {
+    "title": "Pythonではじめるデータ分析　良質メニュー100【AI対応版】 (金魚でもわかるシリーズ)",
+    "author": "梅津 雄一, 中野 貴広",
+    "image": "https://m.media-amazon.com/images/I/51nNifsxjoL._SL160_.jpg",
+    "releaseDate": "2026-10-31",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HB31KFPR?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "python"
+    ]
+  },
+  {
     "title": "Claude AI活用 最強の教科書",
     "author": "西 俊明",
     "image": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
     "releaseDate": "2026-10-27",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4297159554?tag=yzak-nra-22",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HMC1KG3H?tag=yzak-nra-22",
     "tags": [
       "ai",
       "genai",
-      "llm"
-    ]
-  },
-  {
-    "title": "AWSの知識地図［改訂新版］",
-    "author": "菊池 修治, 深澤 俊, 洲崎 義人, 伊豫谷 優希",
-    "image": "https://m.media-amazon.com/images/I/51VQ9P-2pAL._SL160_.jpg",
-    "releaseDate": "2026-10-23",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4297160153?tag=yzak-nra-22",
-    "tags": [
-      "aws"
-    ]
-  },
-  {
-    "title": "ひとりビジネスのためのAIエージェント活用術　爆速でタスクを片付ける！「最強チーム」のつくり方",
-    "author": "池田 朋弘, スギノ ハルカ",
-    "image": "https://m.media-amazon.com/images/I/51gSJItt3cL._SL160_.jpg",
-    "releaseDate": "2026-10-16",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HHQXJ7HF?tag=yzak-nra-22",
-    "tags": [
-      "ai",
       "llm"
     ]
   }
