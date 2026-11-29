@@ -1,5 +1,58 @@
 [
   {
+    "title": "Python機械学習スタートブック (KS情報科学専門書)",
+    "author": "加納 徹",
+    "image": "https://m.media-amazon.com/images/I/51f7FBP9G+L._SL160_.jpg",
+    "releaseDate": "2026-11-27",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4065458994?tag=yzak-nra-22",
+    "tags": [
+      "python"
+    ]
+  },
+  {
+    "title": "AI図鑑 生成AIの使い分けと選び方 2026年冬号: ChatGPT・Gemini・Claudeから画像・動画・アプリ作り・AIエージェントまで　初心者のための100以上のAI比較ガイド（無料で使える範囲つき）",
+    "author": "AIアイデア工房, 黒川 葵",
+    "image": "https://m.media-amazon.com/images/I/51Vo2rNSv4L._SL160_.jpg",
+    "releaseDate": "2026-11-27",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HFLT9XR2?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai",
+      "llm"
+    ]
+  },
+  {
+    "title": "ChatGPT Work & Codexビジネス活用完全入門（できるビジネス）",
+    "author": "野口侑渡",
+    "image": "https://m.media-amazon.com/images/I/51lNXdMe3yL._SL160_.jpg",
+    "releaseDate": "2026-11-25",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4295026093?tag=yzak-nra-22",
+    "tags": [
+      "genai"
+    ]
+  },
+  {
+    "title": "AXリテラシー教科書 生成AIパスポート 公式テキスト 2027年試験シラバス対応",
+    "author": "一般社団法人生成AI活用普及協会（GUGA）",
+    "image": "https://m.media-amazon.com/images/I/51l1QR1vGsL._SL160_.jpg",
+    "releaseDate": "2026-11-24",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HLNQRPRT?tag=yzak-nra-22",
+    "tags": [
+      "ai",
+      "genai"
+    ]
+  },
+  {
+    "title": "AWS認定資格 ソリューションアーキテクト-アソシエイト マンガでわかる！最強クラウド入門書（１）【SAA-C03】: IT未経験の新入社員が「Ping-t」を活用して、AWSの基礎知識と効率的な勉強法を身につけるまで AWS SAA",
+    "author": "ながたき",
+    "image": "https://m.media-amazon.com/images/I/51CkBwbfVVL._SL160_.jpg",
+    "releaseDate": "2026-11-20",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HSBBH8HY?tag=yzak-nra-22",
+    "tags": [
+      "aws"
+    ]
+  },
+  {
     "title": "エンタープライズ品質の設計を実現する　AIエージェント開発入門",
     "author": "堀井 大砂, 森 章, 瀬戸 敏博, 福地 孝哉, 日髙 千紘, 猿橋 大介",
     "image": "https://m.media-amazon.com/images/I/41fDEKhflIL._SL160_.jpg",
@@ -14,9 +67,9 @@
   {
     "title": "できるChatGPT Work&Codex 仕事を自走させるAIエージェント実践術 (できるシリーズ)",
     "author": "清水理史, できるシリーズ編集部",
-    "image": "https://m.media-amazon.com/images/I/51-2LqbfZiL._SL160_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51oHyidyRpL._SL160_.jpg",
     "releaseDate": "2026-11-17",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4295026115?tag=yzak-nra-22",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HNJTTDZ5?tag=yzak-nra-22",
     "tags": [
       "ai",
       "genai",
@@ -24,25 +77,14 @@
     ]
   },
   {
-    "title": "生成AIで学ぶPythonプログラミング入門",
-    "author": "吉田 雅裕",
-    "image": "https://m.media-amazon.com/images/I/41aR6p0JPxL._SL160_.jpg",
-    "releaseDate": "2026-11-11",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4297160056?tag=yzak-nra-22",
+    "title": "フロー指向アーキテクチャ: ドメイン駆動設計、Wardley Mapping、チームトポロジーによる適応型システム",
+    "author": "Susanne Kaiser, 角 征典",
+    "image": "https://m.media-amazon.com/images/I/51if1E9zHkL._SL160_.jpg",
+    "releaseDate": "2026-11-17",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4274235637?tag=yzak-nra-22",
     "tags": [
       "ai",
-      "genai",
-      "python"
-    ]
-  },
-  {
-    "title": "LLMと進める仕様駆動開発",
-    "author": "かるでね, 森一晟",
-    "image": "https://m.media-amazon.com/images/I/519vPa+ELDL._SL160_.jpg",
-    "releaseDate": "2026-11-09",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRJ8B3Y?tag=yzak-nra-22",
-    "tags": [
-      "llm"
+      "architecture"
     ]
   },
   {
@@ -78,16 +120,6 @@
     ]
   },
   {
-    "title": "徹底攻略 AWS認定 ソリューションアーキテクト − プロフェッショナル教科書",
-    "author": "佐々木 拓郎, 小西 秀和, 越川 徹也, 西内 渓太, 西本 悠馬, 大林 優斗",
-    "image": "https://m.media-amazon.com/images/I/510N14VB5dL._SL160_.jpg",
-    "releaseDate": "2026-11-05",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4295025984?tag=yzak-nra-22",
-    "tags": [
-      "aws"
-    ]
-  },
-  {
     "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
     "author": "中村 俊也",
     "image": "https://m.media-amazon.com/images/I/51DywbHK0hL._SL160_.jpg",
@@ -104,7 +136,7 @@
     "author": "神野 雄大",
     "image": "https://m.media-amazon.com/images/I/41vD9rNyYdL._SL160_.jpg",
     "releaseDate": "2026-11-04",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4297160110?tag=yzak-nra-22",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRTGPHX?tag=yzak-nra-22",
     "tags": [
       "ai",
       "aws",
@@ -112,26 +144,14 @@
     ]
   },
   {
-    "title": "Pythonではじめるデータ分析　良質メニュー100【AI対応版】 (金魚でもわかるシリーズ)",
-    "author": "梅津 雄一, 中野 貴広",
-    "image": "https://m.media-amazon.com/images/I/51nNifsxjoL._SL160_.jpg",
-    "releaseDate": "2026-10-31",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HB31KFPR?tag=yzak-nra-22",
+    "title": "「定時退社」「週休3日」を実現！ 仕事が速い人の生成AI活用術 知らないうちに生産性が爆上がりする30のスキル",
+    "author": "石川 和男",
+    "image": "https://m.media-amazon.com/images/I/51rDIEDwnnL._SL160_.jpg",
+    "releaseDate": "2026-10-30",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4569862136?tag=yzak-nra-22",
     "tags": [
       "ai",
-      "python"
-    ]
-  },
-  {
-    "title": "Claude AI活用 最強の教科書",
-    "author": "西 俊明",
-    "image": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
-    "releaseDate": "2026-10-27",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HMC1KG3H?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "genai",
-      "llm"
+      "genai"
     ]
   }
 ]

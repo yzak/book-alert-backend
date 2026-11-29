@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T06:06:44.320Z",
+  "updatedAt": "2026-11-29T06:50:29.031Z",
   "availableTags": [
     {
       "id": "aws",
@@ -69,6 +69,115 @@
   ],
   "books": [
     {
+      "id": "4065458994",
+      "asin": "4065458994",
+      "title": "Python機械学習スタートブック (KS情報科学専門書)",
+      "author": "加納 徹",
+      "authors": [
+        "加納 徹"
+      ],
+      "publisher": "講談社",
+      "releaseDate": "2026-11-27",
+      "publishedAt": "2026-11-27",
+      "image": "https://m.media-amazon.com/images/I/51f7FBP9G+L._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51f7FBP9G+L._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/4065458994?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/4065458994?tag=yzak-nra-22",
+      "tags": [
+        "python"
+      ],
+      "price": 3300,
+      "currency": "JPY"
+    },
+    {
+      "id": "B0HFLT9XR2",
+      "asin": "B0HFLT9XR2",
+      "title": "AI図鑑 生成AIの使い分けと選び方 2026年冬号: ChatGPT・Gemini・Claudeから画像・動画・アプリ作り・AIエージェントまで　初心者のための100以上のAI比較ガイド（無料で使える範囲つき）",
+      "author": "AIアイデア工房, 黒川 葵",
+      "authors": [
+        "AIアイデア工房",
+        "黒川 葵"
+      ],
+      "publisher": "",
+      "releaseDate": "2026-11-27",
+      "publishedAt": "2026-11-27",
+      "image": "https://m.media-amazon.com/images/I/51Vo2rNSv4L._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Vo2rNSv4L._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HFLT9XR2?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HFLT9XR2?tag=yzak-nra-22",
+      "tags": [
+        "ai",
+        "genai",
+        "llm"
+      ],
+      "price": 99,
+      "currency": "JPY"
+    },
+    {
+      "id": "4295026093",
+      "asin": "4295026093",
+      "title": "ChatGPT Work & Codexビジネス活用完全入門（できるビジネス）",
+      "author": "野口侑渡",
+      "authors": [
+        "野口侑渡"
+      ],
+      "publisher": "インプレス",
+      "releaseDate": "2026-11-25",
+      "publishedAt": "2026-11-25",
+      "image": "https://m.media-amazon.com/images/I/51lNXdMe3yL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51lNXdMe3yL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/4295026093?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/4295026093?tag=yzak-nra-22",
+      "tags": [
+        "genai"
+      ],
+      "price": 2420,
+      "currency": "JPY"
+    },
+    {
+      "id": "B0HLNQRPRT",
+      "asin": "B0HLNQRPRT",
+      "title": "AXリテラシー教科書 生成AIパスポート 公式テキスト 2027年試験シラバス対応",
+      "author": "一般社団法人生成AI活用普及協会（GUGA）",
+      "authors": [
+        "一般社団法人生成AI活用普及協会（GUGA）"
+      ],
+      "publisher": "翔泳社",
+      "releaseDate": "2026-11-24",
+      "publishedAt": "2026-11-24",
+      "image": "https://m.media-amazon.com/images/I/51l1QR1vGsL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51l1QR1vGsL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HLNQRPRT?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HLNQRPRT?tag=yzak-nra-22",
+      "tags": [
+        "ai",
+        "genai"
+      ],
+      "price": 2090,
+      "currency": "JPY"
+    },
+    {
+      "id": "B0HSBBH8HY",
+      "asin": "B0HSBBH8HY",
+      "title": "AWS認定資格 ソリューションアーキテクト-アソシエイト マンガでわかる！最強クラウド入門書（１）【SAA-C03】: IT未経験の新入社員が「Ping-t」を活用して、AWSの基礎知識と効率的な勉強法を身につけるまで AWS SAA",
+      "author": "ながたき",
+      "authors": [
+        "ながたき"
+      ],
+      "publisher": "",
+      "releaseDate": "2026-11-20",
+      "publishedAt": "2026-11-20",
+      "image": "https://m.media-amazon.com/images/I/51CkBwbfVVL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51CkBwbfVVL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HSBBH8HY?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HSBBH8HY?tag=yzak-nra-22",
+      "tags": [
+        "aws"
+      ],
+      "price": 398,
+      "currency": "JPY"
+    },
+    {
       "id": "4865944877",
       "asin": "4865944877",
       "title": "エンタープライズ品質の設計を実現する　AIエージェント開発入門",
@@ -97,8 +206,8 @@
       "currency": "JPY"
     },
     {
-      "id": "4295026115",
-      "asin": "4295026115",
+      "id": "B0HNJTTDZ5",
+      "asin": "B0HNJTTDZ5",
       "title": "できるChatGPT Work&Codex 仕事を自走させるAIエージェント実践術 (できるシリーズ)",
       "author": "清水理史, できるシリーズ編集部",
       "authors": [
@@ -108,61 +217,39 @@
       "publisher": "インプレス",
       "releaseDate": "2026-11-17",
       "publishedAt": "2026-11-17",
-      "image": "https://m.media-amazon.com/images/I/51-2LqbfZiL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/51-2LqbfZiL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4295026115?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4295026115?tag=yzak-nra-22",
+      "image": "https://m.media-amazon.com/images/I/51oHyidyRpL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51oHyidyRpL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HNJTTDZ5?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HNJTTDZ5?tag=yzak-nra-22",
       "tags": [
         "ai",
         "genai",
         "llm"
       ],
-      "price": 2200,
+      "price": 2156,
       "currency": "JPY"
     },
     {
-      "id": "4297160056",
-      "asin": "4297160056",
-      "title": "生成AIで学ぶPythonプログラミング入門",
-      "author": "吉田 雅裕",
+      "id": "4274235637",
+      "asin": "4274235637",
+      "title": "フロー指向アーキテクチャ: ドメイン駆動設計、Wardley Mapping、チームトポロジーによる適応型システム",
+      "author": "Susanne Kaiser, 角 征典",
       "authors": [
-        "吉田 雅裕"
+        "Susanne Kaiser",
+        "角 征典"
       ],
-      "publisher": "技術評論社",
-      "releaseDate": "2026-11-11",
-      "publishedAt": "2026-11-11",
-      "image": "https://m.media-amazon.com/images/I/41aR6p0JPxL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/41aR6p0JPxL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4297160056?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4297160056?tag=yzak-nra-22",
+      "publisher": "オーム社",
+      "releaseDate": "2026-11-17",
+      "publishedAt": "2026-11-17",
+      "image": "https://m.media-amazon.com/images/I/51if1E9zHkL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51if1E9zHkL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/4274235637?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/4274235637?tag=yzak-nra-22",
       "tags": [
         "ai",
-        "genai",
-        "python"
+        "architecture"
       ],
-      "price": 3080,
-      "currency": "JPY"
-    },
-    {
-      "id": "B0HNRJ8B3Y",
-      "asin": "B0HNRJ8B3Y",
-      "title": "LLMと進める仕様駆動開発",
-      "author": "かるでね, 森一晟",
-      "authors": [
-        "かるでね",
-        "森一晟"
-      ],
-      "publisher": "シーアンドアール研究所",
-      "releaseDate": "2026-11-09",
-      "publishedAt": "2026-11-09",
-      "image": "https://m.media-amazon.com/images/I/519vPa+ELDL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/519vPa+ELDL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRJ8B3Y?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HNRJ8B3Y?tag=yzak-nra-22",
-      "tags": [
-        "llm"
-      ],
-      "price": 3792,
+      "price": 3960,
       "currency": "JPY"
     },
     {
@@ -231,32 +318,6 @@
       "currency": "JPY"
     },
     {
-      "id": "4295025984",
-      "asin": "4295025984",
-      "title": "徹底攻略 AWS認定 ソリューションアーキテクト − プロフェッショナル教科書",
-      "author": "佐々木 拓郎, 小西 秀和, 越川 徹也, 西内 渓太, 西本 悠馬, 大林 優斗",
-      "authors": [
-        "佐々木 拓郎",
-        "小西 秀和",
-        "越川 徹也",
-        "西内 渓太",
-        "西本 悠馬",
-        "大林 優斗"
-      ],
-      "publisher": "インプレス",
-      "releaseDate": "2026-11-05",
-      "publishedAt": "2026-11-05",
-      "image": "https://m.media-amazon.com/images/I/510N14VB5dL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/510N14VB5dL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4295025984?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4295025984?tag=yzak-nra-22",
-      "tags": [
-        "aws"
-      ],
-      "price": 3520,
-      "currency": "JPY"
-    },
-    {
       "id": "B0HQ2QC9TS",
       "asin": "B0HQ2QC9TS",
       "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
@@ -280,8 +341,8 @@
       "currency": "JPY"
     },
     {
-      "id": "4297160110",
-      "asin": "4297160110",
+      "id": "B0HNRTGPHX",
+      "asin": "B0HNRTGPHX",
       "title": "Amazon Bedrock実践ガイド 〜RAGとAIエージェントで進める業務効率化",
       "author": "神野 雄大",
       "authors": [
@@ -292,60 +353,36 @@
       "publishedAt": "2026-11-04",
       "image": "https://m.media-amazon.com/images/I/41vD9rNyYdL._SL160_.jpg",
       "imageUrl": "https://m.media-amazon.com/images/I/41vD9rNyYdL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/4297160110?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/4297160110?tag=yzak-nra-22",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRTGPHX?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HNRTGPHX?tag=yzak-nra-22",
       "tags": [
         "ai",
         "aws",
         "llm"
       ],
-      "price": 3300,
+      "price": 3234,
       "currency": "JPY"
     },
     {
-      "id": "B0HB31KFPR",
-      "asin": "B0HB31KFPR",
-      "title": "Pythonではじめるデータ分析　良質メニュー100【AI対応版】 (金魚でもわかるシリーズ)",
-      "author": "梅津 雄一, 中野 貴広",
+      "id": "4569862136",
+      "asin": "4569862136",
+      "title": "「定時退社」「週休3日」を実現！ 仕事が速い人の生成AI活用術 知らないうちに生産性が爆上がりする30のスキル",
+      "author": "石川 和男",
       "authors": [
-        "梅津 雄一",
-        "中野 貴広"
+        "石川 和男"
       ],
-      "publisher": "SBクリエイティブ",
-      "releaseDate": "2026-10-31",
-      "publishedAt": "2026-10-31",
-      "image": "https://m.media-amazon.com/images/I/51nNifsxjoL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/51nNifsxjoL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HB31KFPR?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HB31KFPR?tag=yzak-nra-22",
+      "publisher": "PHP研究所",
+      "releaseDate": "2026-10-30",
+      "publishedAt": "2026-10-30",
+      "image": "https://m.media-amazon.com/images/I/51rDIEDwnnL._SL160_.jpg",
+      "imageUrl": "https://m.media-amazon.com/images/I/51rDIEDwnnL._SL160_.jpg",
+      "amazonUrl": "https://www.amazon.co.jp/dp/4569862136?tag=yzak-nra-22",
+      "detailPageUrl": "https://www.amazon.co.jp/dp/4569862136?tag=yzak-nra-22",
       "tags": [
         "ai",
-        "python"
+        "genai"
       ],
-      "price": 3450,
-      "currency": "JPY"
-    },
-    {
-      "id": "B0HMC1KG3H",
-      "asin": "B0HMC1KG3H",
-      "title": "Claude AI活用 最強の教科書",
-      "author": "西 俊明",
-      "authors": [
-        "西 俊明"
-      ],
-      "publisher": "技術評論社",
-      "releaseDate": "2026-10-27",
-      "publishedAt": "2026-10-27",
-      "image": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
-      "imageUrl": "https://m.media-amazon.com/images/I/51p6KcscMhL._SL160_.jpg",
-      "amazonUrl": "https://www.amazon.co.jp/dp/B0HMC1KG3H?tag=yzak-nra-22",
-      "detailPageUrl": "https://www.amazon.co.jp/dp/B0HMC1KG3H?tag=yzak-nra-22",
-      "tags": [
-        "ai",
-        "genai",
-        "llm"
-      ],
-      "price": 2156,
+      "price": 1980,
       "currency": "JPY"
     }
   ]
