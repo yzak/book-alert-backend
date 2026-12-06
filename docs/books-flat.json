@@ -1,20 +1,10 @@
 [
   {
-    "title": "Python機械学習スタートブック (KS情報科学専門書)",
-    "author": "加納 徹",
-    "image": "https://m.media-amazon.com/images/I/51f7FBP9G+L._SL160_.jpg",
+    "title": "作りながら学べる　Claude Codeの基本 AIエージェントを思い通りに動かす、CLAUDE.mdと構成ファイルの育て方",
+    "author": "山田 祥寛, 高江 賢, 山田 研二, 山田 奈美",
+    "image": "https://m.media-amazon.com/images/I/51NPtO2Mj2L._SL160_.jpg",
     "releaseDate": "2026-11-27",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4065458994?tag=yzak-nra-22",
-    "tags": [
-      "python"
-    ]
-  },
-  {
-    "title": "AI図鑑 生成AIの使い分けと選び方 2026年冬号: ChatGPT・Gemini・Claudeから画像・動画・アプリ作り・AIエージェントまで　初心者のための100以上のAI比較ガイド（無料で使える範囲つき）",
-    "author": "AIアイデア工房, 黒川 葵",
-    "image": "https://m.media-amazon.com/images/I/51Vo2rNSv4L._SL160_.jpg",
-    "releaseDate": "2026-11-27",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HFLT9XR2?tag=yzak-nra-22",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4815646813?tag=yzak-nra-22",
     "tags": [
       "ai",
       "genai",
@@ -50,18 +40,6 @@
     "amazonUrl": "https://www.amazon.co.jp/dp/B0HSBBH8HY?tag=yzak-nra-22",
     "tags": [
       "aws"
-    ]
-  },
-  {
-    "title": "エンタープライズ品質の設計を実現する　AIエージェント開発入門",
-    "author": "堀井 大砂, 森 章, 瀬戸 敏博, 福地 孝哉, 日髙 千紘, 猿橋 大介",
-    "image": "https://m.media-amazon.com/images/I/41fDEKhflIL._SL160_.jpg",
-    "releaseDate": "2026-11-18",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4865944877?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "architecture",
-      "llm"
     ]
   },
   {
@@ -117,41 +95,6 @@
     "amazonUrl": "https://www.amazon.co.jp/dp/B0HQP3CX1P?tag=yzak-nra-22",
     "tags": [
       "database"
-    ]
-  },
-  {
-    "title": "ChatGPT Work 新世代仕事術 AIエージェント化したChatGPTをフル活用",
-    "author": "中村 俊也",
-    "image": "https://m.media-amazon.com/images/I/51DywbHK0hL._SL160_.jpg",
-    "releaseDate": "2026-11-05",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HQ2QC9TS?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "genai",
-      "llm"
-    ]
-  },
-  {
-    "title": "Amazon Bedrock実践ガイド 〜RAGとAIエージェントで進める業務効率化",
-    "author": "神野 雄大",
-    "image": "https://m.media-amazon.com/images/I/41vD9rNyYdL._SL160_.jpg",
-    "releaseDate": "2026-11-04",
-    "amazonUrl": "https://www.amazon.co.jp/dp/B0HNRTGPHX?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "aws",
-      "llm"
-    ]
-  },
-  {
-    "title": "「定時退社」「週休3日」を実現！ 仕事が速い人の生成AI活用術 知らないうちに生産性が爆上がりする30のスキル",
-    "author": "石川 和男",
-    "image": "https://m.media-amazon.com/images/I/51rDIEDwnnL._SL160_.jpg",
-    "releaseDate": "2026-10-30",
-    "amazonUrl": "https://www.amazon.co.jp/dp/4569862136?tag=yzak-nra-22",
-    "tags": [
-      "ai",
-      "genai"
     ]
   }
 ]
